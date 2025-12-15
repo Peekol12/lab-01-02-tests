@@ -1,0 +1,146 @@
+{
+	"info": {
+		"_postman_id": "c5d45da4-7e19-455e-9b00-885e9ea2b7ff",
+		"name": "Calculator",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "50792081",
+		"_collection_link": "https://sergei-nokhrin555-4112627.postman.co/workspace/jon's-Workspace~1151a1ba-01f9-4712-838e-b45dc579376d/collection/50792081-c5d45da4-7e19-455e-9b00-885e9ea2b7ff?action=share&source=collection_link&creator=50792081"
+	},
+	"item": [
+		{
+			"name": "add",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "subtract",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "multiply",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "divide",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "sin",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "cos",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "tan",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "sqrt",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		}
+	],
+	"event": [
+		{
+			"listen": "prerequest",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"requests": {},
+				"exec": [
+					""
+				]
+			}
+		},
+		{
+			"listen": "test",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"requests": {},
+				"exec": [
+					""
+				]
+			}
+		}
+	],
+	"variable": [
+		{
+			"key": "base_url",
+			"value": "",
+			"description": "node red"
+		},
+		{
+			"key": "base_url/add",
+			"value": "",
+			"description": "add"
+		},
+		{
+			"key": "base_url/subtract",
+			"value": "",
+			"description": "subtract"
+		},
+		{
+			"key": "base_url/multiply",
+			"value": "",
+			"description": "multiply"
+		},
+		{
+			"key": "base_url/divide",
+			"value": "",
+			"description": "divide"
+		},
+		{
+			"key": "base_url/sin",
+			"value": "",
+			"description": "sin"
+		},
+		{
+			"key": "base_url/cos",
+			"value": "",
+			"description": "cos"
+		},
+		{
+			"key": "base_url/tan",
+			"value": "",
+			"description": "tan"
+		},
+		{
+			"key": "base_url/sqrt",
+			"value": "",
+			"description": "sqrt"
+		}
+	]
+}
